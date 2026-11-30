@@ -4,5 +4,3 @@ __pycache__/
 venv/
 output/
 *.zip
-.cursor/
-.claude/
